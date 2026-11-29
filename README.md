@@ -1,45 +1,48 @@
-# 0C4rn4g3
+<div align="center">
 
-Developer from Romania. I build Minecraft plugins and game systems —
-focused on mechanics, packets, and effects that change how things feel to play.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF4D4D&center=true&vCenter=true&width=700&lines=Game+developer+%7C+Gameplay+systems+%26+networking;Minecraft+%7C+Unity+%7C+Unreal+%7C+Roblox+(Luau)" alt="Typing SVG" />
 
-**3+ years** in Minecraft plugin development &nbsp;·&nbsp; **4+ years** in game development
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<br>
+**3+ years** Minecraft plugins · **4+ years** game development
 
-## What I Work With
+</div>
 
-- Packets & event handling
-- Custom effects, particles & attributes
-- Mechanics that change how Minecraft feels to play
+---
 
-<br>
+### Featured projects
 
-## Stack
+- **[PlayerWelcomer](https://github.com/FinalCarnage942/PlayerWelcomer)**: Customizable join messages and rewards
+- **[CAbilityStones](https://github.com/FinalCarnage942/CAbilityStones)**: Collectible stones with unique powers
+- **[DamageNumbers](https://github.com/FinalCarnage942/DamageNumbers)**: Floating combat feedback
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spigot](https://img.shields.io/badge/Spigot-%23F68C1E.svg?style=for-the-badge&logo=spigotmc&logoColor=white)
-![PaperMC](https://img.shields.io/badge/PaperMC-%23006BB6.svg?style=for-the-badge&logo=paper&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-%23000000.svg?style=for-the-badge&logo=intellijidea&logoColor=white)
+*Unity, Unreal, and Roblox projects in progress.*
 
-<br>
+---
 
-## Projects
+### Contributions
 
-&nbsp;**[PlayerWelcomer](https://github.com/FinalCarnage942/PlayerWelcomer)**
-&nbsp;Greets new players on join with customizable messages and rewards.
+<div align="center">
 
-&nbsp;**[CAbilityStones](https://github.com/FinalCarnage942/CAbilityStones)**
-&nbsp;Collectible ability stones that grant unique powers and effects.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0C4rn4g3/0C4rn4g3/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/0C4rn4g3/0C4rn4g3/output/github-contribution-grid-snake.svg" />
+</picture>
 
-&nbsp;**[DamageNumbers](https://github.com/FinalCarnage942/DamageNumbers)**
-&nbsp;Floating damage indicators for combat feedback.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0C4rn4g3&layout=compact&hide_border=true&theme=dracula" alt="Top languages" />
 
-<br>
+</div>
+---
 
-## Contact
+<div align="center">
 
-**Discord** &nbsp;`0c4rn4g3`
-**Gmail** &nbsp;`contant.0c4rn4g3@gmail.com`
+[![Discord](https://img.shields.io/badge/Discord-0c4rn4g3-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contant.0c4rn4g3@gmail.com)
+
+</div>
