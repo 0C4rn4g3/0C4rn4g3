@@ -35,7 +35,6 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/0C4rn4g3/0C4rn4g3/output/github-contribution-grid-snake.svg" />
 </picture>
 </div>
----
 
 <div align="center">
 
