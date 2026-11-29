@@ -34,9 +34,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0C4rn4g3/0C4rn4g3/output/github-contribution-grid-snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/0C4rn4g3/0C4rn4g3/output/github-contribution-grid-snake.svg" />
 </picture>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0C4rn4g3&layout=compact&hide_border=true&theme=dracula" alt="Top languages" />
-
 </div>
 ---
 
